@@ -62,10 +62,10 @@ The locked validation tie-break is event F1, precision, recall, proximity to
 | CNN--LSTM | 0.82 |
 | U-net | 0.90 |
 | RU-net | 0.90 |
-| CNN--LSTM, 33 channels, 64 observations | 0.66 |
-| CNN--LSTM, 34 channels, 32 observations | 0.62 |
-| CNN--LSTM, 34 channels, 64 observations | 0.64 |
-| CNN--LSTM, 34 channels, 128 observations | 0.66 |
+| CNN--LSTM, 33 channels, 64 observations | 0.90 |
+| CNN--LSTM, 34 channels, 32 observations | 0.74 |
+| CNN--LSTM, 34 channels, 64 observations | 0.82 |
+| CNN--LSTM, 34 channels, 128 observations | 0.86 |
 
 The common configuration search for the SAOCP-inspired Online implementation
 uses only the original candidate set: coverage `0.30, 0.35, ..., 0.95` and
